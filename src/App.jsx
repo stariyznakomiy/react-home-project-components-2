@@ -3,7 +3,7 @@ import styles from './App.module.css';
 import data from './data.json';
 
 export const App = () => {
-    const [steps, setSteps] = useState(data);
+    const [steps] = useState(data);
     const [activeIndex, setActiveIndex] = useState(0);
 
     const onPrevButtonClick = () => {
